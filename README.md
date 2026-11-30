@@ -7,7 +7,6 @@ I'm a master's student in **Computer Science and Technology** at **Shanghai Jiao
 ### Research & Projects
 
 * **Humanoid basketball.** I combine imitation learning and RL to study how a humanoid can time its hand movements to catch and dribble a moving ball.
-* **Cross-Domain Offline RL:** Working on optimal representation learning and developing a cross-domain diffusion policy.
 * **Safe and Efficient RL:** Focused on improving RL agent safety.
 * **Cross-Domain RL Project:** Training RL agents for domain transfer to enhance cross-environment generalization, utilizing representation and imitation learning.
 
