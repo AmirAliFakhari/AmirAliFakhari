@@ -1,9 +1,8 @@
-# Hi there, I'm Amirali Fakhari 👋
+# Hi there, I'm AmirAli Fakhari 👋
 
+I'm a master's student in **Computer Science and Technology** at **Shanghai Jiao Tong University (SJTU)**. I work with Prof. Yue Gao in RL2-Lab, where I use reinforcement learning and imitation learning to teach humanoid robots to catch and dribble a basketball.
 
-I'm a passionate Student and Researcher at Amirkabir University of Technology (AUT), pursuing a Bachelor's in Applied Mathematics with a minor in Computer Science.
-
-My primary research interests are specifically in **Deep Reinforcement Learning**, **AI Safety**, and **Sim-to-Real Transfer**.
+I previously studied Applied Mathematics with a minor in Computer Science at Amirkabir University of Technology (AUT). My broader research interests include learning policies that transfer across robots, sim-to-real transfer, and AI safety.
 
 ---
 
